@@ -1,0 +1,47 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Meja Referensi — Mockup CloudFormation</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:#f4f1ea;color:#17202b}button{border:0;cursor:pointer;font:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;padding:10px 22px;background:#17202b;color:#fff}.logo{background:#f59e0b;color:#17202b;font-weight:900;padding:6px 10px;border-radius:8px}.top b{font-size:17px}.top span{color:#b9c4d0;font-size:13px}.top nav{margin-left:auto;display:flex;gap:8px}.top nav button{background:#263448;color:#fff;padding:8px 14px;border-radius:999px}.top nav button.on{background:#f59e0b;color:#17202b;font-weight:800}
+.wrap{display:grid;grid-template-columns:258px minmax(0,1fr) 228px;gap:34px;max-width:1440px;margin:0 auto;padding:26px 28px 70px}
+.rail{position:sticky;top:76px;align-self:start}.search{background:#fff;border-radius:14px;padding:14px;box-shadow:0 8px 28px #17202b14}.search input{width:100%;border:0;background:#eef1f4;border-radius:10px;padding:12px;font:inherit}.hit{margin-top:10px;background:#fff7e8;border-radius:10px;padding:10px 12px;font-size:14px}.hit b{color:#b45309}
+.rail h3,.side h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7a8494;margin:22px 0 8px}.svc{display:flex;justify-content:space-between;padding:7px 10px;border-radius:8px;color:#334155;text-decoration:none}.svc:hover,.svc.on{background:#fff}.svc small{color:#94a3b8}
+main{min-width:0}.crumb{color:#7a8494;font-size:14px}h1{font-size:42px;letter-spacing:-.03em;margin:6px 0 4px}.meta{color:#64748b}.lead{font-size:18px;max-width:68ch}
+h2{font-size:24px;margin:38px 0 10px;letter-spacing:-.02em}pre{white-space:pre-wrap;word-break:break-word;background:#101826;color:#dbe7f5;border-radius:16px;padding:20px;overflow:auto;font:14px/1.65 ui-monospace,monospace}pre .k{color:#fbbf24}pre .c{color:#7dd3a8}
+.prop{padding:16px 2px;border-bottom:1px solid #ddd6c8}.prop:first-of-type{border-top:1px solid #ddd6c8}.prop h4{margin:0 0 4px;font:700 17px ui-monospace,monospace;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.prop p{margin:4px 0;color:#475569;max-width:70ch}
+.badge{font:700 11px system-ui;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:#e2e8f0;color:#475569}.req{background:#fee2e2;color:#991b1b}.cond{background:#ffedd5;color:#9a3412}.opt{background:#dcfce7;color:#166534}.wo{background:#ede9fe;color:#5b21b6;cursor:help;position:relative}
+.wo:hover::after,.wo:focus::after{content:"Write-only: bisa diisi saat dibuat/diubah, tidak bisa dibaca kembali. Biasanya password.";position:absolute;left:0;top:130%;z-index:9;width:250px;background:#17202b;color:#fff;padding:12px;border-radius:12px;font:400 13px/1.45 system-ui;letter-spacing:0;text-transform:none;box-shadow:0 14px 34px #0004}
+.side{position:sticky;top:76px;align-self:start}.side a{display:block;padding:7px 10px;border-radius:8px;color:#475569;text-decoration:none}.side a.on{background:#17202b;color:#fff;font-weight:700}.mini{margin-top:20px;background:#101826;color:#dbe7f5;border-radius:14px;padding:14px;font:12px/1.6 ui-monospace,monospace;white-space:pre-wrap}.copy{width:100%;margin-top:10px;background:#f59e0b;color:#17202b;font-weight:800;padding:11px;border-radius:999px}
+.see{display:flex;gap:8px;flex-wrap:wrap}.see a{background:#fff;color:#17202b;padding:9px 13px;border-radius:999px;text-decoration:none;font-weight:650}
+@media(max-width:1100px){.wrap{grid-template-columns:220px minmax(0,1fr)}.side{display:none}}
+@media(max-width:760px){.top{flex-wrap:wrap;padding:10px 14px}.top nav{margin:0;width:100%}.top nav button{flex:1;padding:9px 4px;font-size:13px}.wrap{display:block;padding:18px 16px 60px}.rail{position:static}.rail .svc,.rail h3{display:none}h1{font-size:32px;word-break:break-word}.lead{font-size:16px}pre{font-size:12.5px;padding:16px}}
+</style></head><body>
+<header class="top"><span class="logo">AWS</span><div><b>CloudFormation</b> <span>323 service · 2.002 resource</span></div><nav><button class="on">Cari</button><button>Panduan</button><button>Template</button></nav></header>
+<div class="wrap">
+<aside class="rail"><div class="search"><input value="EC2::vpc" aria-label="Cari"><div class="hit"><b>AWS::EC2::VPC</b><br>1 resource · detail internal</div></div>
+<h3>Service populer</h3><a class="svc on" href="#">EC2 <small>129</small></a><a class="svc" href="#">S3 <small>18</small></a><a class="svc" href="#">Lambda <small>24</small></a><a class="svc" href="#">RDS <small>31</small></a><a class="svc" href="#">IAM <small>42</small></a><a class="svc" href="#">Semua 323 service →</a></aside>
+<main><div class="crumb">EC2 / Resource</div><h1>AWS::EC2::VPC</h1><p class="meta">13 atribut · 2 wajib bersyarat · 6 opsional · 5 read-only · 45 Region</p>
+<p class="lead">Virtual private cloud. VPC wajib punya blok CIDR IPv4, atau blok dari pool IPAM. Di bawah ini semua atributnya, berlabel wajib atau opsional.</p>
+<h2>Syntax</h2><pre><span class="k">Resources:</span>
+  ContohVpc:
+    <span class="k">Type:</span> AWS::EC2::VPC
+    <span class="k">Properties:</span>
+      CidrBlock: String        <span class="c"># WAJIB BERSYARAT</span>
+      EnableDnsHostnames: Boolean  <span class="c"># OPSIONAL</span>
+      InstanceTenancy: String  <span class="c"># OPSIONAL</span>
+      Tags: [ Tag, ... ]       <span class="c"># OPSIONAL</span></pre>
+<h2>Properties</h2>
+<div class="prop"><h4>CidrBlock <span class="badge cond">WAJIB BERSYARAT</span><span class="badge">create-only</span></h4><p>String · contoh <code>10.0.0.0/16</code>. Wajib salah satu: ini atau Ipv4IpamPoolId.</p></div>
+<div class="prop"><h4>Ipv4IpamPoolId <span class="badge cond">WAJIB BERSYARAT</span><button class="badge wo">write-only ?</button></h4><p>String. ID pool IPAM sumber blok CIDR. Hover/tap badge untuk artinya.</p></div>
+<div class="prop"><h4>EnableDnsHostnames <span class="badge opt">OPSIONAL</span></h4><p>Boolean · default false. Instance di VPC mendapat hostname DNS.</p></div>
+<div class="prop"><h4>InstanceTenancy <span class="badge opt">OPSIONAL</span></h4><p>String · default, dedicated, atau host.</p></div>
+<h2>Return values</h2><p><code>!Ref ContohVpc</code> mengembalikan <b>VpcId</b>. <code>!GetAtt ContohVpc.CidrBlock</code> mengambil blok CIDR-nya.</p>
+<h2>Examples</h2><pre>ContohVpc:
+  Type: AWS::EC2::VPC
+  Properties:
+    CidrBlock: "10.0.0.0/16"   <span class="c"># WAJIB BERSYARAT</span>
+    EnableDnsHostnames: true   <span class="c"># OPSIONAL</span>
+    InstanceTenancy: default   <span class="c"># OPSIONAL</span></pre>
+<h2>See also</h2><div class="see"><a href="#">Subnet</a><a href="#">SecurityGroup</a><a href="#">RouteTable</a><a href="#">VPCCidrBlock</a></div></main>
+<aside class="side"><h3>On this page</h3><a class="on" href="#">Syntax</a><a href="#">Properties</a><a href="#">Return values</a><a href="#">Examples</a><a href="#">See also</a>
+<div class="mini">CidrBlock: "10.0.0.0/16"
+EnableDnsHostnames: true</div><button class="copy">Salin template</button></aside>
+</div></body></html>

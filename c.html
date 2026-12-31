@@ -1,0 +1,40 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C Buku Panduan — Mockup CloudFormation</title><style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 Georgia,'Times New Roman',serif;background:#fbfaf7;color:#1c2a26}button{border:0;cursor:pointer;font:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:12px 24px;background:#123c33;color:#fff;font-family:system-ui}.logo{background:#f2c14e;color:#123c33;font-weight:900;padding:6px 10px;border-radius:8px}.top nav{margin-left:auto;display:flex;gap:6px}.top nav button{background:transparent;color:#cfe3dc;padding:8px 13px;border-radius:999px;font-family:system-ui;font-size:14px}.top nav button.on{background:#fff;color:#123c33;font-weight:800}
+.hero{max-width:760px;margin:0 auto;padding:44px 22px 6px;text-align:left}.kicker{font:800 12px system-ui;letter-spacing:.16em;text-transform:uppercase;color:#0f766e}.hero h1{font-size:52px;line-height:1.05;letter-spacing:-.02em;margin:10px 0}.hero p{color:#4b5d57;font-size:19px}
+.search{display:flex;gap:10px;margin:24px 0 8px;font-family:system-ui}.search input{flex:1;border:0;background:#e9efec;border-radius:999px;padding:16px 20px;font:inherit;min-width:0}.search button{background:#123c33;color:#fff;font-weight:800;padding:0 24px;border-radius:999px}.hit{font-family:system-ui;font-size:14px;color:#0f766e;font-weight:700}
+.onpage{position:sticky;top:58px;z-index:4;background:#fbfaf7;padding:10px 0;font-family:system-ui}.onpage div{max-width:760px;margin:0 auto;padding:0 22px;display:flex;gap:8px;overflow:auto}.onpage a{white-space:nowrap;background:#e9efec;color:#24423a;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:14px}.onpage a.on{background:#123c33;color:#fff;font-weight:800}
+main{max-width:760px;margin:0 auto;padding:8px 22px 80px}h2{font-size:30px;margin:42px 0 8px;letter-spacing:-.01em}main p{color:#33463f}
+pre{white-space:pre-wrap;word-break:break-word;background:#10201c;color:#d7e8e0;border-radius:16px;padding:20px;overflow:auto;font:14px/1.7 ui-monospace,monospace}pre .c{color:#8fd6b4}pre .k{color:#f2c14e}
+table{width:100%;border-collapse:collapse;font-family:system-ui;font-size:15px}th{text-align:left;color:#6b7d76;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:10px 8px}td{padding:14px 8px;border-top:1px solid #e3e8e4;vertical-align:top}td:first-child{font:700 15px ui-monospace,monospace}
+.badge{display:inline-block;font:700 11px system-ui;letter-spacing:.05em;padding:4px 8px;border-radius:999px;background:#e9efec;color:#24423a;white-space:nowrap}.cond{background:#ffedd5;color:#9a3412}.opt{background:#dcfce7;color:#166534}.wo{background:#ede9fe;color:#5b21b6;cursor:help;position:relative;font-family:system-ui}
+.wo:hover::after,.wo:focus::after{content:"Write-only: bisa diisi saat dibuat/diubah, tidak bisa dibaca kembali. Biasanya password.";position:absolute;left:0;top:135%;z-index:9;width:250px;background:#123c33;color:#fff;padding:12px;border-radius:12px;font:400 13px/1.45 system-ui;white-space:normal;box-shadow:0 14px 34px #0003}
+.see{display:flex;gap:8px;flex-wrap:wrap;font-family:system-ui}.see a{background:#e9efec;color:#123c33;padding:10px 15px;border-radius:999px;text-decoration:none;font-weight:700}
+@media(max-width:760px){.top{padding:10px 14px}.top nav button{padding:8px 7px;font-size:12.5px}.top b{display:none}.hero{padding-top:28px}.hero h1{font-size:36px}.search button{padding:0 16px}table,thead,tbody,tr,td{display:block}thead{display:none}td{border:0;padding:4px 0}tr{padding:14px 0;border-top:1px solid #e3e8e4;display:block}pre{font-size:12.5px}}
+</style></head><body>
+<header class="top"><span class="logo">AWS</span><b style="font-family:system-ui">CloudFormation</b><nav><button class="on">Cari</button><button>Panduan</button><button>Template</button></nav></header>
+<section class="hero"><div class="kicker">EC2 · Resource · 45 Region</div><h1>AWS::EC2::VPC</h1>
+<p>Virtual private cloud, dijelaskan seperti bab buku: mulai dari bentuknya, lalu tiap atributnya, lalu contoh utuhnya.</p>
+<div class="search"><input value="EC2::vpc" aria-label="Cari"><button>Cari</button></div><div class="hit">Ketemu: AWS::EC2::VPC — kamu sedang membacanya.</div></section>
+<nav class="onpage"><div><a class="on" href="#">Syntax</a><a href="#">Properties</a><a href="#">Return values</a><a href="#">Examples</a><a href="#">See also</a></div></nav>
+<main><h2>Syntax</h2><pre><span class="k">Resources:</span>
+  ContohVpc:
+    <span class="k">Type:</span> AWS::EC2::VPC
+    <span class="k">Properties:</span>
+      CidrBlock: String           <span class="c"># WAJIB BERSYARAT</span>
+      EnableDnsHostnames: Boolean <span class="c"># OPSIONAL</span></pre>
+<h2>Properties</h2>
+<table><thead><tr><th>Atribut</th><th>Wajib?</th><th>Keterangan</th></tr></thead><tbody>
+<tr><td>CidrBlock</td><td><span class="badge cond">WAJIB BERSYARAT</span></td><td>String, contoh 10.0.0.0/16. Salah satu dengan Ipv4IpamPoolId.</td></tr>
+<tr><td>Ipv4IpamPoolId</td><td><span class="badge cond">WAJIB BERSYARAT</span> <button class="badge wo">write-only ?</button></td><td>String. Hover badge untuk artinya.</td></tr>
+<tr><td>EnableDnsHostnames</td><td><span class="badge opt">OPSIONAL</span></td><td>Boolean, default false.</td></tr>
+<tr><td>InstanceTenancy</td><td><span class="badge opt">OPSIONAL</span></td><td>default, dedicated, atau host.</td></tr>
+</tbody></table>
+<h2>Return values</h2><p><code>!Ref ContohVpc</code> mengembalikan <b>VpcId</b>, identitas utama VPC ini.</p>
+<h2>Examples</h2><pre>ContohVpc:
+  Type: AWS::EC2::VPC
+  Properties:
+    CidrBlock: "10.0.0.0/16"  <span class="c"># WAJIB BERSYARAT</span>
+    EnableDnsHostnames: true  <span class="c"># OPSIONAL</span></pre>
+<h2>See also</h2><div class="see"><a href="#">Subnet</a><a href="#">SecurityGroup</a><a href="#">RouteTable</a></div></main>
+</body></html>

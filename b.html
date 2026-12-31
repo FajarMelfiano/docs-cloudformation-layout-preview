@@ -1,0 +1,48 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B Konsol Gelap — Mockup CloudFormation</title><style>
+*{box-sizing:border-box}body{margin:0;font:15.5px/1.55 system-ui,sans-serif;background:#0b111c;color:#dbe4f0}button{border:0;cursor:pointer;font:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;gap:14px;align-items:center;padding:10px 18px;background:#0f1726}.logo{background:#f59e0b;color:#111827;font-weight:900;padding:6px 10px;border-radius:8px}.search{flex:1;max-width:560px;background:#1b2740;border-radius:999px;padding:10px 16px;color:#fbbf24;font-family:ui-monospace,monospace}.top span{color:#8fa1ba;font-size:13px}
+.wrap{display:grid;grid-template-columns:64px minmax(0,1fr) 430px;min-height:calc(100vh - 54px)}
+.rail{background:#0f1726;padding:16px 8px;display:flex;flex-direction:column;gap:8px}.rail button{background:transparent;color:#8fa1ba;border-radius:12px;padding:12px 2px;font-size:11px}.rail button.on{background:#f59e0b;color:#111827;font-weight:900}
+main{padding:30px 38px 70px;min-width:0}.crumb{color:#8fa1ba}h1{font-size:40px;letter-spacing:-.03em;margin:6px 0;color:#fff}.meta{color:#8fa1ba}.lead{font-size:17px;color:#b9c7da;max-width:66ch}
+.tabs{display:flex;gap:8px;margin:24px 0 4px;flex-wrap:wrap}.tabs button{background:#1b2740;color:#cbd5e1;padding:9px 15px;border-radius:999px}.tabs button.on{background:#fff;color:#111827;font-weight:800}
+h2{font-size:22px;color:#fff;margin:34px 0 8px}.prop{padding:15px 0;border-bottom:1px solid #1e2c47}.prop h4{margin:0 0 3px;font:700 16px ui-monospace,monospace;color:#fff;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.prop p{margin:3px 0;color:#9fb0c7}
+.badge{font:700 11px system-ui;letter-spacing:.05em;padding:4px 8px;border-radius:999px;background:#24334f;color:#b9c7da}.cond{background:#7c2d12;color:#fed7aa}.opt{background:#14532d;color:#bbf7d0}.wo{background:#4c1d95;color:#ddd6fe;cursor:help;position:relative}
+.wo:hover::after,.wo:focus::after{content:"Write-only: bisa diisi saat dibuat/diubah, tidak bisa dibaca kembali. Biasanya password.";position:absolute;left:0;top:135%;z-index:9;width:250px;background:#fff;color:#111827;padding:12px;border-radius:12px;font:400 13px/1.45 system-ui;box-shadow:0 14px 34px #0008}
+.code{background:#070d17;padding:22px;position:sticky;top:54px;height:calc(100vh - 54px);overflow:auto}.code .tabs{margin-top:0}.code pre{font:13.5px/1.7 ui-monospace,monospace;color:#c9d8ec;white-space:pre-wrap;word-break:break-word}.code .k{color:#fbbf24}.code .c{color:#6ee7a8}.copy{width:100%;background:#f59e0b;color:#111827;font-weight:900;padding:12px;border-radius:999px;margin:14px 0}
+.see{display:flex;gap:8px;flex-wrap:wrap}.see a{background:#1b2740;color:#e2e8f0;padding:9px 13px;border-radius:999px;text-decoration:none}
+@media(max-width:1080px){.wrap{grid-template-columns:56px minmax(0,1fr) 340px}main{padding:24px}}
+@media(max-width:760px){.top span{display:none}.wrap{display:block}.rail{flex-direction:row;padding:8px 12px;position:sticky;top:54px;z-index:4}.rail button{flex:1}main{padding:20px 16px 30px}h1{font-size:31px;word-break:break-word}.code{position:static;height:auto;margin:0 16px 60px;border-radius:18px}}
+</style></head><body>
+<header class="top"><span class="logo">AWS</span><div class="search">⌕ EC2::vpc</div><span>323 service · 2.002 resource</span></header>
+<div class="wrap">
+<nav class="rail"><button class="on">CARI</button><button>SVC</button><button>PANDUAN</button><button>TMPL</button><button>ISTILAH</button></nav>
+<main><div class="crumb">EC2 / Resource</div><h1>AWS::EC2::VPC</h1><p class="meta">2 wajib bersyarat · 6 opsional · 5 read-only</p>
+<p class="lead">Virtual private cloud. Baca propertinya, template-nya selalu terlihat di panel kode. Tidak perlu bolak-balik scroll.</p>
+<div class="tabs"><button class="on">Syntax</button><button>Properties</button><button>Return values</button><button>Examples</button><button>See also</button></div>
+<h2>Properties</h2>
+<div class="prop"><h4>CidrBlock <span class="badge cond">WAJIB BERSYARAT</span><span class="badge">create-only</span></h4><p>String · <code>10.0.0.0/16</code>. Wajib salah satu dengan Ipv4IpamPoolId.</p></div>
+<div class="prop"><h4>Ipv4IpamPoolId <span class="badge cond">WAJIB BERSYARAT</span><button class="badge wo">write-only ?</button></h4><p>String. Hover badge untuk penjelasan istilahnya.</p></div>
+<div class="prop"><h4>EnableDnsHostnames <span class="badge opt">OPSIONAL</span></h4><p>Boolean · default false.</p></div>
+<div class="prop"><h4>InstanceTenancy <span class="badge opt">OPSIONAL</span></h4><p>String · default / dedicated / host.</p></div>
+<div class="prop"><h4>Tags <span class="badge opt">OPSIONAL</span></h4><p>Daftar Tag: Key + Value.</p></div>
+<h2>Return values</h2><p><code>!Ref ContohVpc</code> → <b>VpcId</b> · <code>!GetAtt ContohVpc.CidrBlock</code></p>
+<h2>See also</h2><div class="see"><a href="#">Subnet</a><a href="#">SecurityGroup</a><a href="#">RouteTable</a></div></main>
+<aside class="code"><div class="tabs"><button class="on">Template lengkap</button><button>Syntax</button></div>
+<pre><span class="k">Resources:</span>
+  ContohVpc:
+    <span class="k">Type:</span> AWS::EC2::VPC
+    <span class="k">Properties:</span>
+      CidrBlock: "10.0.0.0/16"
+        <span class="c"># WAJIB BERSYARAT</span>
+      EnableDnsHostnames: true
+        <span class="c"># OPSIONAL</span>
+      EnableDnsSupport: true
+        <span class="c"># OPSIONAL</span>
+      InstanceTenancy: default
+        <span class="c"># OPSIONAL</span>
+      Tags:
+        - Key: Nama
+          Value: contoh-vpc
+        <span class="c"># OPSIONAL</span></pre>
+<button class="copy">Salin template</button></aside>
+</div></body></html>
